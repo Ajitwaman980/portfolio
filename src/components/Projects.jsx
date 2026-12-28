@@ -142,7 +142,7 @@ const Projects = () => {
         "Tailwind CSS",
       ],
       github: "https://github.com/Ajitwaman980/stayHome",
-      demo: "https://stayhome1-gg67cyz8.b4a.run/",
+      demo: "https://styesimple.onrender.com/",
       image: satysimpleImage,
     },
     {
